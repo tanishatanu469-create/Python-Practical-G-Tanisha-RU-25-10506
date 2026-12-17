@@ -1,0 +1,20 @@
+
+========== SERVER LOG ANALYSIS REPORT ==========
+Report Generated: 2026-12-17 19:14:57.228245
+------------------------------------------------
+Total Lines      : 25
+Total Words      : 151
+Total Characters : 1256
+
+Severity Level Count:
+INFO    : 13
+WARNING : 6
+ERROR   : 6
+
+Top 5 Most Frequent Words:
+20261217        : 25
+info            : 13
+warning         : 6
+error           : 6
+server          : 5
+================================================
